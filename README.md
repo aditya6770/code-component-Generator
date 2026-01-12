@@ -3,9 +3,11 @@ AI-based UI component generator using React , tailwind CSS and JavaScript
 
 ## Tech Stack
 - React.js
-- Vite
+- Gemini API
 - Tailwind CSS
 - JavaScript
+- Axios / Fetch
+- ESLint
 
 ## Run 
 - npm install
