@@ -8,5 +8,7 @@ AI-based UI component generator using React , tailwind CSS and JavaScript
 - JavaScript
 
 ## Run 
-npm install
-npm run dev
+- npm install
+- npm run dev
+
+
